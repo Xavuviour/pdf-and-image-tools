@@ -37,7 +37,7 @@ A lightweight, browser-based toolkit to convert multiple PDFs to PNG/JPG, resize
 Open the hosted link in any desktop or mobile browser:
 
 ```text
-https://Xavuviour.github.io/pdf-and-image-tools/
+https://github.com/Xavuviour/pdf-and-image-tools
 ```
 
 ### Option 2: Run Locally
